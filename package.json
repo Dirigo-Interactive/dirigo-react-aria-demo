@@ -1,0 +1,22 @@
+{
+  "name": "dirigo-react-aria-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Every React Aria component styled with Dirigo tokens, in light, dark and high contrast",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dirigo-tokens": "file:../dirigo-tokens",
+    "react": "^19.3.1",
+    "react-aria-components": "^1.22.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  }
+}
