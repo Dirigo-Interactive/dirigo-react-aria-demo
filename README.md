@@ -41,6 +41,18 @@ npm run dev        # http://localhost:5173, then use the bar at the top
 
 `npm run build` writes a static site to `dist/`, and `npm run preview` serves it.
 
+## Share it on GitHub Pages
+
+`.github/workflows/pages.yml` builds the demo with the latest `dirigo-tokens` and publishes it
+whenever `main` changes. To set it up once, go to Settings > Pages and set Source to
+**GitHub Actions**. After a change in `dirigo-tokens` alone, run the workflow by hand from the
+Actions tab.
+
+The published site is public unless the organization's GitHub plan supports private Pages. Its
+pages ask search engines not to index them.
+
+## Working with the tokens
+
 Changes in `dirigo-tokens` show up here as soon as you rebuild that repo
 (`npm run build` there), because the dependency is a link to the sibling folder
 (`"dirigo-tokens": "file:../dirigo-tokens"`). To use the GitHub repo instead, change it to
