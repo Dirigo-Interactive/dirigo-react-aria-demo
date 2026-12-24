@@ -21,6 +21,8 @@ export const LINKEDIN = "https://www.linkedin.com/company/dirigo-interactive";
 export const PAGES = {
   home: "./website.html",
   services: "./services.html",
+  assessment: "./needs-assessment.html",
+  planning: "./strategic-planning.html",
   blog: "./blog.html",
   contact: "./contact.html",
   about: "./website.html#about",

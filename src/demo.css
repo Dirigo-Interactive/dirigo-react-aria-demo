@@ -56,3 +56,29 @@
 .demo-bar nav a[aria-current="page"] { background: var(--di-color-accent-default); color: var(--di-color-text-on-accent); }
 .demo-bar .react-aria-RadioGroup { flex-direction: row; align-items: center; gap: var(--di-space-3); margin: 0; }
 .demo-bar .react-aria-Radio { min-height: 2rem; }
+
+/* Content patterns page */
+.lib-layout > main > h2 { margin: var(--di-space-7) 0 0; padding-bottom: var(--di-space-3); border-bottom: 4px solid var(--di-color-highlight-default); }
+.lib-layout > main > h2:first-child { margin-top: 0; }
+.lib-pattern { padding: var(--di-space-6) 0 var(--di-space-5); scroll-margin-top: var(--di-space-3); }
+.lib-pattern > h3 { margin-bottom: var(--di-space-2); }
+.lib-use { color: var(--di-color-text-muted); }
+.lib-stage { padding: var(--di-space-3) 0; }
+.lib-stage[data-bleed] { padding: 0; border: 1px solid var(--di-color-border-subtle); border-radius: var(--di-radius-lg); overflow: hidden; }
+.lib-stage .di-section { padding: var(--di-space-6) 0; }
+.lib-stage[data-bleed] .di-section-title { font-size: var(--di-font-size-2xl); }
+.lib-stage[data-bleed] .di-hero-title { font-size: var(--di-font-size-3xl); }
+.lib-stage[data-bleed] .di-container { padding: 0 var(--di-space-5); }
+.lib-stage .di-onpage .di-container { padding: 0; }
+.lib-stage > h4 { margin: var(--di-space-5) 0 var(--di-space-3); font-size: var(--di-font-size-md); }
+.lib-stage > h4:first-child { margin-top: 0; }
+.lib-code { border: 0; }
+.lib-code.react-aria-Disclosure .react-aria-Button[slot="trigger"] { width: auto; font-size: var(--di-font-size-sm); color: var(--di-color-text-link); }
+.lib-code pre { margin: 0; padding: var(--di-space-4); white-space: pre-wrap; overflow-wrap: anywhere; background: var(--di-color-bg-sunken); border-radius: var(--di-radius-md); }
+.lib-map { width: 100%; min-width: 36rem; border-collapse: collapse; }
+.lib-map :is(th, td) { padding: var(--di-space-2) var(--di-space-3); text-align: start; vertical-align: top; border-bottom: 1px solid var(--di-color-border-subtle); }
+.lib-map thead th { background: var(--di-color-bg-subtle); border-bottom: 2px solid var(--di-color-border-default); }
+.lib-toc p { margin: var(--di-space-4) 0 var(--di-space-1); padding: 0 var(--di-space-2); font-size: var(--di-font-size-sm); font-weight: var(--di-font-weight-bold); color: var(--di-color-text-muted); }
+.lib-toc > div > div:first-child p { margin-top: 0; }
+.lib-toc ul { position: static; }
+@media (min-width: 60rem) { .lib-toc > div { position: sticky; top: var(--di-space-4); max-height: calc(100vh - 2rem); overflow: auto; } }

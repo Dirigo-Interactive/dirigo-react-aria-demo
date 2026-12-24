@@ -29,6 +29,7 @@ export default function DemoBar({ current }) {
 
   const pages = [
     ["components", "./", "Components"],
+    ["patterns", "./patterns.html", "Content patterns"],
     ["website", "./website.html", "Website, Idea B"],
   ];
 
