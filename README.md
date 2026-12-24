@@ -1,16 +1,21 @@
 # Dirigo React Aria demo
 
-Two pages built with React Aria Components and `dirigo-tokens`, with a bar at the top for
+Pages built with React Aria Components and `dirigo-tokens`, with a bar at the top for
 switching pages and themes (light, dark, high contrast or match system):
 
 * **Components** (`index.html`): every component the tokens style, plus a compact density
   switch. Use it to review the tokens, try components with a keyboard and screen reader, and
   spot styling gaps before they reach pdffer.
+* **Content patterns** (`patterns.html`): cards, sections and other building blocks for
+  service pages, with guidance and code for each. It also maps the content on the live needs
+  assessment and strategic planning pages to the component that handles it.
 * **Website, Idea B**: the Lighthouse direction for dirigointeractive.com, rebuilt with
-  React Aria and the tokens. Four pages that link to each other:
+  React Aria and the tokens. Six pages that link to each other:
   * `website.html`: home page, from the approved mockup
   * `services.html`: who we work with, the needs assessment, what follows it, how we work,
     and an FAQ (React Aria Disclosure)
+  * `needs-assessment.html` and `strategic-planning.html`: the live service pages, rebuilt
+    with the content components and their current copy. Their pictures load from the live site.
   * `contact.html`: the 15-minute call (links to the live booking page) and a "Write to
     us" form. The form is a demo and sends nothing.
   * `blog.html`: the real posts from dirigointeractive.com/blog with a search filter,
@@ -52,7 +57,7 @@ the two-tone focus ring, and a swatch list of the semantic color tokens.
 
 | Path | What it is |
 |---|---|
-| `src/main.jsx` | Loads the token CSS (`dist/tokens.css`, `css/base.css`, `css/components.css`) and the app |
+| `src/main.jsx` | Loads the token CSS (`dist/tokens.css`, `css/base.css`, `css/components.css`) and the app. The website and patterns pages also load `css/content.css` |
 | `src/App.jsx` | The showcase, plus small wrappers (`DiCheckbox`, `DiSwitch`) that add the inner markup the Dirigo CSS expects |
 | `src/demo.css` | Layout for the components page and the shared demo bar |
 | `src/DemoBar.jsx` | Page links and theme switcher shared by both pages; remembers the theme |
@@ -60,6 +65,9 @@ the two-tone focus ring, and a swatch list of the semantic color tokens.
 | `src/Website.jsx` | Website home page |
 | `src/site/Chrome.jsx` | Shared header, footer, page hero and call-to-action band |
 | `src/site/Services.jsx`, `Contact.jsx`, `Blog.jsx`, `ContactForm.jsx` | Inner pages and the contact form |
+| `src/ui/` | Content components (`Layout.jsx`, `Cards.jsx`, `Content.jsx`); their styles are in `dirigo-tokens/css/content.css` |
+| `src/Patterns.jsx` | The content patterns page |
+| `src/site/NeedsAssessment.jsx`, `StrategicPlanning.jsx` | Service pages built from `src/ui/` |
 | `src/website.css` | Website styles, all from Dirigo tokens |
 
 ## Checked

@@ -6,7 +6,7 @@ import {
   Heading,
   Link,
 } from "react-aria-components";
-import { Arrow, CtaBand, Eyebrow, Icon, LIVE, SCHEDULE_15, PageHero, SiteFooter, SiteHeader } from "./Chrome.jsx";
+import { Arrow, CtaBand, Eyebrow, Icon, LIVE, PAGES, SCHEDULE_15, PageHero, SiteFooter, SiteHeader } from "./Chrome.jsx";
 
 /* Services landing page. Content is drawn from the live site's audience pages
    (municipalities, schools and libraries), condensed. */
@@ -45,7 +45,7 @@ const AREAS = [
 ];
 
 const NEXT = [
-  ["Strategic planning", "A phased plan with costs, timelines, and owners, so leaders can budget and departments can follow it.", <><path d="M4 19V5M4 19h16" /><path d="M8 15l4-4 3 3 5-6" /></>],
+  ["Strategic planning", "A phased plan with costs, timelines, and owners, so leaders can budget and departments can follow it.", <><path d="M4 19V5M4 19h16" /><path d="M8 15l4-4 3 3 5-6" /></>, PAGES.planning],
   ["In-depth audits", "Manual testing of your most important sites, portals, and documents against WCAG 2.1 and 2.2 AA, with a prioritized action plan.", <><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></>],
   ["Document remediation", "Agendas, budgets, notices, and other documents brought to WCAG 2.1 AA, plus coaching for your staff and developers as they fix web content.", <><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" /><path d="M9 14l2 2 4-4" /></>],
   ["Training", "Live sessions for the staff who publish content, so new barriers don't get added.", <><path d="M3 5h18v11H3z" /><path d="M8 21h8M12 16v5" /></>],
@@ -111,6 +111,7 @@ export default function Services() {
                 <li><strong>1</strong><span>prioritized report</span></li>
               </ul>
               <Link href={SCHEDULE_15} className="site-btn" data-variant="gold">Talk to us about a needs assessment <Arrow /></Link>
+              <p className="site-assess-more"><Link href={PAGES.assessment} className="site-on-dark-link">What a needs assessment covers</Link></p>
             </div>
             <ol className="site-areas">
               {AREAS.map(([title, text], i) => (
@@ -129,11 +130,12 @@ export default function Services() {
           <h2 id="next-h">Take on the work <span className="site-accent">in the right order</span></h2>
           <p className="site-section-lead">Each of these can follow the assessment, in whatever order your report says matters most.</p>
           <ul className="site-cards site-cards-3">
-            {NEXT.map(([title, text, icon], i) => (
+            {NEXT.map(([title, text, icon, href], i) => (
               <li key={title} className="site-card">
                 <span className="site-card-icon" data-tone={["info", "success", "warning"][i % 3]}><Icon>{icon}</Icon></span>
                 <h3>{title}</h3>
                 <p>{text}</p>
+                {href && <p className="site-card-more"><Link href={href}>More about {title.toLowerCase()}</Link></p>}
               </li>
             ))}
           </ul>
